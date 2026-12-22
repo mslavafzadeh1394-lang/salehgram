@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صالح‌گرام</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="appbody">
+<div id="auth" class="auth hidden">
+  <form id="authForm" class="card">
+    <img src="/favicon.svg" width="72" height="72" alt="">
+    <h1>صالح‌گرام</h1>
+    <div class="tabs"><button type="button" data-mode="login" class="on">ورود</button><button type="button" data-mode="register">ثبت‌نام</button></div>
+    <input name="username" placeholder="نام کاربری (لاتین)" autocomplete="username" dir="ltr" required>
+    <input name="display_name" placeholder="نام نمایشی" class="reg hidden">
+    <input name="password" type="password" placeholder="رمز عبور" autocomplete="current-password" dir="ltr" required>
+    <div id="authErr" class="err"></div>
+    <button class="btn big" id="authBtn">ورود</button>
+  </form>
+</div>
+<div id="main" class="layout hidden">
+  <aside id="side" class="side">
+    <div class="sidehead">
+      <button id="logout" class="icon" title="خروج">&#9099;</button>
+      <input id="search" placeholder="جستجوی کاربر با نام کاربری" dir="auto">
+      <button id="newGroup" class="icon" title="گروه جدید">&#128101;</button>
+    </div>
+    <div id="results" class="list"></div>
+    <div id="chats" class="list"></div>
+  </aside>
+  <section id="pane" class="pane">
+    <div id="empty" class="empty">یک گفتگو را انتخاب کنید یا کاربری را جستجو کنید</div>
+    <div id="conv" class="conv hidden">
+      <div class="convhead">
+        <button id="back" class="icon back">&#8594;</button>
+        <div class="avatar" id="cAvatar"></div>
+        <div class="ctitle"><b id="cTitle"></b><small id="cStatus"></small></div>
+        <button id="addMember" class="icon hidden" title="افزودن عضو">+</button>
+      </div>
+      <div id="msgs" class="msgs"></div>
+      <form id="composer" class="composer">
+        <label class="icon" title="ارسال عکس">&#128206;<input type="file" id="file" accept="image/*" hidden></label>
+        <input id="text" placeholder="پیام" autocomplete="off" dir="auto">
+        <button class="send" title="ارسال">&#10148;</button>
+      </form>
+    </div>
+  </section>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
